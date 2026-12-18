@@ -1,10 +1,10 @@
-# MorphMuse AI 🎨 — Creative Image Transformation Studio
+# MorphMuse AI — Creative Image Transformation Studio
 
 MorphMuse AI is a Streamlit-based creative image transformation application that combines deep learning-based image recognition with computer vision techniques to transform sketches and photographs.
 
 ## Features
 
-### ✏️ Sketch Alchemy
+### Sketch Alchemy
 
 - Upload photographs of hand-drawn sketches.
 - Preprocess sketches to improve visibility.
@@ -13,7 +13,7 @@ MorphMuse AI is a Streamlit-based creative image transformation application that
 - Apply colour palettes and artistic transformations.
 - Download transformed artwork as PNG.
 
-### 🌈 Photo Dreamer
+### Photo Dreamer
 
 - Upload photographs.
 - Recognise image content using pretrained MobileNetV3Small.
@@ -21,12 +21,12 @@ MorphMuse AI is a Streamlit-based creative image transformation application that
 - Adjust transformation intensity.
 - Download transformed images.
 
-### 🖼️ My Gallery
+### My Gallery
 
 - Browse previously saved creations.
 - View sketch and photo transformations.
 
-### ℹ️ About AI
+### About AI
 
 - Explore the models, techniques and technologies used in MorphMuse AI.
 

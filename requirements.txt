@@ -2,7 +2,7 @@
 streamlit>=1.36,<2.0
 numpy>=2.1,<2.2
 Pillow>=10.3
-opencv-python-headless>=4.10,<5.0
+opencv-python-headless==4.11.0.86
 matplotlib>=3.8
 pandas>=2.1
 scikit-learn>=1.4

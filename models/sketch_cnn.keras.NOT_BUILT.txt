@@ -1,0 +1,3 @@
+This model is intentionally not fabricated. Generate it by running:
+python training/prepare_dataset.py --per-class 3000
+python training/train_sketch.py --epochs 12 --batch-size 64

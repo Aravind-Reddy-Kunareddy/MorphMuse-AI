@@ -1,0 +1,1 @@
+Downloaded Google Quick, Draw! simplified NDJSON files are stored here by training/prepare_dataset.py.

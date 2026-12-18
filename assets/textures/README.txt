@@ -1,0 +1,1 @@
+Optional texture assets can be added here. The first version uses generated palette-based treatments.
